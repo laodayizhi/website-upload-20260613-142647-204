@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>影片搜索 - 国产高清影视</title>
+    <meta name="description" content="国产高清影视站内搜索，支持按影片名称、地区、年份、类型、标签搜索电影、剧集与综艺节目。">
+    <meta name="keywords" content="免费国产影视,国产剧在线观看,国产电影,综艺节目,无广告播放,高清影视,正版影视,流畅播放,影片搜索,电影搜索,剧集搜索">
+    <link rel="stylesheet" href="./assets/style.css">
+    <script defer src="./assets/search-index.js"></script>
+    <script defer src="./assets/app.js"></script>
+</head>
+<body>
+    
+<header class="site-header">
+    <div class="header-inner">
+        <a class="brand" href="./index.html" aria-label="国产高清影视">
+            <span class="brand-mark">▶</span>
+            <span class="brand-text">国产高清影视</span>
+        </a>
+        <nav class="desktop-nav" aria-label="主导航">
+            <a class="nav-link" href="./index.html">首页</a><a class="nav-link" href="./categories.html">分类</a><a class="nav-link" href="./ranking.html">排行榜</a><a class="nav-link is-active" href="./search.html">搜索</a>
+        </nav>
+        <form class="header-search" action="./search.html" method="get">
+            <input type="search" name="q" placeholder="搜索影片..." autocomplete="off">
+            <button type="submit">搜索</button>
+        </form>
+        <button class="menu-toggle" type="button" aria-label="打开菜单" aria-expanded="false">☰</button>
+    </div>
+    <div class="mobile-menu">
+        <form class="mobile-search" action="./search.html" method="get">
+            <input type="search" name="q" placeholder="搜索影片..." autocomplete="off">
+            <button type="submit">搜索</button>
+        </form>
+        <nav aria-label="移动导航">
+            <a class="mobile-link" href="./index.html">首页</a><a class="mobile-link" href="./categories.html">分类</a><a class="mobile-link" href="./ranking.html">排行榜</a><a class="mobile-link is-active" href="./search.html">搜索</a>
+        </nav>
+    </div>
+</header>
+    
+<main class="page-shell">
+    <section class="page-hero small-hero">
+        <span class="section-kicker">站内搜索</span>
+        <h1>搜索影片</h1>
+        <p>输入影片名、地区、类型、年份或标签，快速定位想看的高清内容。</p>
+        <form class="search-page-form" action="./search.html" method="get">
+            <input id="search-input" type="search" name="q" placeholder="搜索影片..." autocomplete="off">
+            <button type="submit">搜索</button>
+        </form>
+    </section>
+    <section class="search-status" id="search-status">输入关键词开始搜索</section>
+    <section class="movie-grid all-movie-grid" id="search-results"></section>
+</main>
+    
+<footer class="site-footer">
+    <div class="footer-grid">
+        <div>
+            <a class="footer-brand" href="./index.html">国产高清影视</a>
+            <p>免费国产高清影视在线观看平台，提供海量正版国产剧、电影、综艺节目，无广告流畅播放，支持手机电脑多端同步观看，1080P高清画质。</p>
+        </div>
+        <div>
+            <h2>内容分类</h2>
+            <div class="footer-links">
+                <a href="./category-guochan.html">国产精选</a><a href="./category-movie.html">电影专区</a><a href="./category-series.html">剧集连播</a><a href="./category-romance.html">爱情青春</a><a href="./category-suspense.html">悬疑犯罪</a><a href="./category-action.html">动作冒险</a><a href="./category-comedy.html">喜剧家庭</a><a href="./category-fantasy.html">科幻奇幻</a>
+            </div>
+        </div>
+        <div>
+            <h2>快捷入口</h2>
+            <div class="footer-links">
+                <a href="./ranking.html">热播排行</a>
+                <a href="./categories.html">分类总览</a>
+                <a href="./search.html">影片搜索</a>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">Copyright © 国产高清影视. All Rights Reserved.</div>
+</footer>
+    
+    <script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?95df08bc498ee0333203841fd6fee1eb";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+</body>
+</html>
